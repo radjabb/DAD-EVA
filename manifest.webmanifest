@@ -1,7 +1,7 @@
 {
- "name": "Sayım Tətbiqi",
- "short_name": "Sayım",
- "description": "Əsas vəsait sayımı (offline)",
+ "name": "DAD-EVA",
+ "short_name": "DAD-EVA",
+ "description": "DAD-EVA — əsas vəsait sayımı (oflayn)",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
